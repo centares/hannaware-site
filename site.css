@@ -34,4 +34,4 @@ article ol, article ul { padding-left: 22px; }
 .callout { border-left: 4px solid var(--blue); background: var(--bg-soft); padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 18px 0; }
 .meta { color: var(--muted); font-size: 14px; }
 footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: 14px; }
-@media (max-width: 640px) { nav { display: none; } .hero { padding: 40px 0; } .hero h1 { font-size: 28px; } }
+@media (max-width: 640px) { header .wrap { flex-wrap: wrap; } nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; width: 100%; } nav a { margin-left: 0; font-size: 14px; } .hero { padding: 40px 0; } .hero h1 { font-size: 28px; } }
